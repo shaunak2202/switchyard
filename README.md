@@ -1,5 +1,7 @@
 # Switchyard
 
+[![CI](https://github.com/shaunak2202/switchyard/actions/workflows/ci.yml/badge.svg)](https://github.com/shaunak2202/switchyard/actions/workflows/ci.yml)
+
 Switchyard is an OpenAI-compatible LLM inference gateway. Point any OpenAI SDK at it by changing
 the base URL. Behind that one endpoint it routes requests across providers (Groq, Ollama, and a
 fault-injecting mock), streams tokens back over SSE, and fails cleanly when an upstream
